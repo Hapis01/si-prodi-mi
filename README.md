@@ -282,7 +282,7 @@ Proyek ini dilisensikan di bawah MIT License - lihat file [LICENSE](LICENSE) unt
 
 **Hafiz Batubara**
 - Email: hapisbatubara@gmail.com
-- GitHub: [@hafisbatubara](https://github.com/hafisbatubara)
+- GitHub: https://github.com/Hapis01
 
 ## 🙏 Ucapan Terima Kasih
 
